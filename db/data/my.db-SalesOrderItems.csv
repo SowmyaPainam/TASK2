@@ -1,0 +1,5 @@
+ID,ProductName,Quantity,UnitPrice,Currency,salesOrder_ID,createdAt,createdBy,modifiedAt,modifiedBy
+9e1f4c3a-5a2b-4d0c-9d7e-1f2a3b4c5d01,Laptop,1,15000.00,INR,3fa85f64-5717-4562-b3fc-2c963f66afa6,2025-01-01T10:05:00Z,system,2025-01-01T10:05:00Z,system
+4c2d1b9e-7f6a-4b3d-9e12-6a5b4c3d2e10,Mouse,2,500.00,INR,3fa85f64-5717-4562-b3fc-2c963f66afa6,2025-01-01T10:06:00Z,system,2025-01-01T10:06:00Z,system
+2a9c8d7e-6f5b-4a3c-9d8e-7b6a5c4d3e21,Mobile Phone,1,24500.50,INR,1c9a6462-9c8d-4f57-bb32-8c89b6f8a7e1,2025-01-02T11:35:00Z,system,2025-01-02T11:35:00Z,system
+8d7c6b5a-4e3f-4a9d-8c7b-6a5e4f3d2c11,Headphones,2,4450.00,INR,7b2f3c1a-8d65-4c9e-9e34-3a9bfae9d123,2025-01-03T09:20:00Z,system,2025-01-03T09:20:00Z,system

@@ -1,0 +1,4 @@
+ID,OrderNo,CustomerName,TotalAmount,Status,createdAt,createdBy,modifiedAt,modifiedBy
+3fa85f64-5717-4562-b3fc-2c963f66afa6,SO1001,Rahul Sharma,15000.00,NEW,2025-01-01T10:00:00Z,system,2025-01-01T10:00:00Z,system
+1c9a6462-9c8d-4f57-bb32-8c89b6f8a7e1,SO1002,Anita Verma,24500.50,PROCESSING,2025-01-02T11:30:00Z,system,2025-01-02T11:30:00Z,system
+7b2f3c1a-8d65-4c9e-9e34-3a9bfae9d123,SO1003,Vikram Singh,8900.00,COMPLETED,2025-01-03T09:15:00Z,system,2025-01-03T09:15:00Z,system
