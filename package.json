@@ -25,7 +25,7 @@
     "app/project1"
   ],
   "cds": {
-    "requires": {      
+    "requires": {
       "[production]": {
         "db": "hana",
         "auth": "xsuaa"

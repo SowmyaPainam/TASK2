@@ -68,6 +68,15 @@ resources:
         oauth2-configuration:
           redirect-uris:
             - https://*~{app-api/app-uri}/**
+        role-collections:
+          - name: 'IsManager (TASK2 ${org}-${space})'
+            description: 'generated'
+            role-template-references:
+              - '$XSAPPNAME.IsManager'
+          - name: 'Employee (TASK2 ${org}-${space})'
+            description: 'generated'
+            role-template-references:
+              - '$XSAPPNAME.Employee'
     requires:
       - name: app-api
   - name: TASK2-db
